@@ -1,0 +1,115 @@
+/* Загальні стилі */
+* {
+  box-sizing: border-box; /* в ширину width та висоту height елемента враховуються рамки border та відступи padding */
+}
+
+.app {
+  font-family: Verdana, Geneva, sans-serif;
+  position: relative;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.menu {
+  text-align: center;
+  list-style: none;
+}
+
+.golovna {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  color: blue;
+}
+
+.app {
+  background-image: url(../img/uzbek.webp);
+  background-size: cover;
+  min-height: 100vh;
+}
+body {
+  margin: 0px;
+}
+.slider-block {
+  width: 500px; /* ширина слайдів + поміняти в img1,img2,img3,img4 */
+  margin: 50px auto;
+  position: relative;
+}
+
+.slide {
+  border-radius: 10px;
+}
+
+.txt {
+  color: midnightblue;
+  font-size: 16px;
+  background-color: white;
+  opacity: 70%;
+  text-align: center;
+  padding: 8px;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  opacity: 40%;
+  background-color: royalBlue;
+  border-radius: 50%;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.active {
+  opacity: 100%;
+}
+
+.nextBtn {
+  background-image: url("../img/slider/right.png");
+  width: 50px;
+  height: 50px;
+  opacity: 40%;
+  cursor: pointer;
+  position: absolute;
+  top: 120px;
+  right: -80px;
+}
+
+.nextBtn:hover {
+  opacity: 100%;
+}
+
+.backBtn {
+  background-image: url("../img/slider/left.png");
+  width: 50px;
+  height: 50px;
+  opacity: 40%;
+  cursor: pointer;
+  position: absolute;
+  top: 120px;
+  left: -80px;
+}
+
+.backBtn:hover {
+  opacity: 100%;
+}
+div {
+  color: midnightblue;
+  font-size: 16px;
+
+  opacity: 100%;
+  text-align: center;
+  padding: 8px;
+}
+
+.sixseven {
+  border: 1px solid black;
+  background-color: red;
+}
